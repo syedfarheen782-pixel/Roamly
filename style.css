@@ -1,0 +1,365 @@
+/* 1. MODERN CSS RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+:root {
+    --green: #174d3b;
+    --orange: #e9a66b;
+    --cream: #faf8f2;
+    --dark: #252c28;
+    --white: #ffffff;
+}
+
+/* 2. GENERAL STYLING */
+body {
+    font-family: Arial, sans-serif;
+    background: var(--cream);
+    color: var(--dark);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* 3. NAVIGATION - FLEXBOX */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 7%;
+    gap: 20px;
+    background: var(--cream);
+}
+
+.logo {
+    color: var(--green);
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: var(--orange);
+}
+
+nav {
+    display: flex;
+    gap: 28px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: var(--dark);
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: var(--orange);
+}
+
+.nav-button {
+    background: var(--green);
+    color: white;
+    padding: 12px 20px;
+    border-radius: 30px;
+}
+
+/* 4. HERO SECTION */
+.hero {
+    min-height: 570px;
+    margin: 10px 3%;
+    padding: 90px 8%;
+    border-radius: 20px;
+    background:
+        linear-gradient(90deg, #102b23e8, #102b2340),
+        url("https://images.unsplash.com/photo-1470770841072-f978cf4d019e")
+        center/cover;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.eyebrow {
+    color: var(--orange);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: clamp(40px, 7vw, 75px);
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: var(--orange);
+}
+
+.hero-description {
+    max-width: 450px;
+    margin-bottom: 30px;
+}
+
+.primary-button {
+    display: inline-block;
+    background: var(--orange);
+    color: #222;
+    padding: 15px 25px;
+    border-radius: 30px;
+    font-weight: bold;
+}
+
+.hero-note {
+    align-self: flex-end;
+    background: #ffffff24;
+    padding: 20px;
+    border-radius: 15px;
+    backdrop-filter: blur(8px);
+}
+
+/* 5. COMMON SECTIONS */
+.section {
+    padding: 80px 7%;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    margin-bottom: 35px;
+    gap: 20px;
+}
+
+.section h2 {
+    font-size: clamp(28px, 4vw, 42px);
+    color: var(--green);
+}
+
+/* 6. DESTINATIONS - CSS GRID */
+.destination-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.destination-card {
+    position: relative;
+    height: 350px;
+    border-radius: 16px;
+    overflow: hidden;
+    background: var(--green);
+    color: white;
+}
+
+.destination-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s;
+}
+
+.destination-card:hover img {
+    transform: scale(1.08);
+}
+
+.card-info {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 25px;
+    background: linear-gradient(transparent, #000000c9);
+}
+
+.card-info span {
+    color: var(--orange);
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.card-info h3 {
+    font-size: 25px;
+}
+
+/* 7. EXPERIENCES */
+.experiences {
+    text-align: center;
+    background: #eeeae0;
+}
+
+.experience-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.experience-card {
+    background: var(--white);
+    padding: 35px 20px;
+    border-radius: 15px;
+}
+
+.experience-icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.experience-card h3 {
+    color: var(--green);
+    margin-bottom: 10px;
+}
+
+/* 8. TRIP PLANNER */
+.planner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.planner-text h2 {
+    font-size: clamp(35px, 5vw, 55px);
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.trip-form {
+    background: white;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 5px 25px #0000000d;
+}
+
+.trip-form label {
+    display: block;
+    margin: 15px 0 7px;
+    font-weight: bold;
+}
+
+.trip-form input,
+.trip-form select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+.trip-form button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 25px;
+    background: var(--green);
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.trip-form button:hover {
+    background: #28745a;
+}
+
+/* 9. ACCESSIBILITY */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+    outline: 3px solid var(--orange);
+    outline-offset: 4px;
+}
+
+/* 10. FOOTER */
+footer {
+    background: var(--green);
+    color: white;
+    padding: 30px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+footer .logo {
+    color: white;
+}
+
+footer a:last-child {
+    color: var(--orange);
+}
+
+/* 11. RESPONSIVE DESIGN */
+@media (max-width: 800px) {
+    .navbar {
+        flex-wrap: wrap;
+    }
+
+    .destination-grid,
+    .experience-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .planner {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-note {
+        display: none;
+    }
+}
+
+@media (max-width: 550px) {
+    .navbar {
+        flex-direction: column;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .nav-button {
+        display: none;
+    }
+
+    .hero {
+        min-height: 480px;
+        padding: 50px 8%;
+    }
+
+    .destination-grid,
+    .experience-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .section {
+        padding: 55px 6%;
+    }
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+    }
+}
